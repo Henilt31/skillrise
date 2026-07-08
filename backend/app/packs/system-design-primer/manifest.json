@@ -1,0 +1,56 @@
+{
+  "slug": "system-design-primer",
+  "name": "System Design Mastery",
+  "description": "Learn how to design large-scale systems: networking, storage, caching, scalability, and security fundamentals.",
+  "repo_name": "donnemartin/system-design-primer",
+  "repo_url": "https://github.com/donnemartin/system-design-primer",
+  "content_file": "content.md",
+  "images_dir": "images",
+  "content_updated_at": "2026-03-19",
+  "accent_color": "#5b8cff",
+  "category_videos": {
+    "Networking": "UpZWf1tH6K0",
+    "Storage": "NtMvNh0WFVM",
+    "Security": "muujW_JlcuM",
+    "Scalability": "FxAom29OEKE",
+    "Performance": "FxAom29OEKE",
+    "Architecture": "FxAom29OEKE"
+  },
+  "skip_sections": [
+    "Motivation", "Anki flashcards", "Contributing", "Under development",
+    "Credits", "Contact info", "License"
+  ],
+  "category_map": {
+    "Index of system design topics": ["Networking", "BASICS"],
+    "Study guide": ["Architecture", "BASICS"],
+    "How to approach a system design interview question": ["Architecture", "BASICS"],
+    "System design interview questions with solutions": ["Architecture", "INTERMEDIATE"],
+    "Object-oriented design interview questions with solutions": ["Architecture", "INTERMEDIATE"],
+    "System design topics: start here": ["Architecture", "BASICS"],
+    "Performance vs scalability": ["Performance", "BASICS"],
+    "Latency vs throughput": ["Performance", "BASICS"],
+    "Availability vs consistency": ["Scalability", "INTERMEDIATE"],
+    "Consistency patterns": ["Scalability", "INTERMEDIATE"],
+    "Availability patterns": ["Scalability", "INTERMEDIATE"],
+    "Domain name system": ["Networking", "BASICS"],
+    "Content delivery network": ["Networking", "INTERMEDIATE"],
+    "Load balancer": ["Networking", "INTERMEDIATE"],
+    "Reverse proxy (web server)": ["Networking", "INTERMEDIATE"],
+    "Application layer": ["Architecture", "INTERMEDIATE"],
+    "Database": ["Storage", "ADVANCED"],
+    "Cache": ["Caching", "INTERMEDIATE"],
+    "Asynchronism": ["Scalability", "ADVANCED"],
+    "Communication": ["Networking", "ADVANCED"],
+    "Security": ["Security", "INTERMEDIATE"],
+    "Appendix": ["Architecture", "BASICS"]
+  },
+  "category_keywords": {
+    "Networking": ["dns", "cdn", "proxy", "load balanc", "network", "tcp", "udp", "http"],
+    "Storage": ["database", "sql", "storage", "blob", "file system", "replicat"],
+    "Caching": ["cache", "cdn", "memcache", "redis"],
+    "Scalability": ["scal", "consisten", "availab", "async", "queue", "sharding", "partition"],
+    "Performance": ["performance", "latency", "throughput", "speed"],
+    "Security": ["security", "auth", "encrypt", "https", "oauth", "vulnerab"]
+  },
+  "default_category": "Architecture"
+}
